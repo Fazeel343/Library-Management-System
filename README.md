@@ -42,7 +42,7 @@ git clone https://github.com/Fazeel343/Library-Management-System.git
 
 ###2️⃣ Compile the Program
 ```bash
-g++ Library.cpp -o l=Library
+g++ Library.cpp -o Library
 ```
 
 ###3️⃣ Run the Program
